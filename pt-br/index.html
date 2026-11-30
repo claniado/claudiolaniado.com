@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Ajuda prática para pequenas empresas em Las Vegas e Henderson. IA e automação, identidade de marca, sites, conteúdo, relacionamento com clientes e melhorias no dia a dia.">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="canonical" href="https://claudiolaniado.com/pt-br/">
+  <link rel="alternate" hreflang="en" href="https://claudiolaniado.com/">
+  <link rel="alternate" hreflang="pt-BR" href="https://claudiolaniado.com/pt-br/">
+  <link rel="alternate" hreflang="x-default" href="https://claudiolaniado.com/">
+
+  <script>
+    (function () {
+      var key = 'claudiolaniado.language';
+      var url = new URL(window.location.href);
+      var port = document.documentElement.lang === 'pt-BR';
+      try {
+        if (port || url.searchParams.get('lang') === 'en') {
+          localStorage.setItem(key, port ? 'pt-BR' : 'en');
+        } else if (localStorage.getItem(key) === 'pt-BR') {
+          url.pathname = '/pt-br/';
+          window.location.replace(url.href);
+          return;
+        }
+      } catch (_) {
+        // Language links still work if the browser blocks persistence.
+      }
+      if (url.searchParams.get('lang') === 'en') {
+        url.searchParams.delete('lang');
+        history.replaceState(null, '', url.pathname + url.search + url.hash);
+      }
+    }());
+  </script>
+  <!-- Google Analytics 4: ClaudioLaniado.com (separate from MemoireSnap) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9795J0YWYH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-9795J0YWYH');
+  </script>
+  <title>Claudio Laniado — Ajuda prática para pequenas empresas</title>
+  <style>
+    :root{
+      color-scheme:light;
+      --burgundy:#72283E;
+      --burgundy-dark:#5f2033;
+      --ink:#1c1b1f;
+      --text:#46444a;
+      --soft:#6a6770;
+      --line:#e8e4e8;
+      --panel:#fcfbfc;
+      --panel-2:#f7f5f7;
+      --white:#ffffff;
+      --shadow:0 16px 40px rgba(26,19,24,.08);
+      --radius-xl:32px;
+      --radius-lg:24px;
+      --radius-md:18px;
+      --serif:Iowan Old Style, Palatino Linotype, Book Antiqua, Georgia, "Times New Roman", serif;
+      --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--white);color:var(--ink);font:16px/1.62 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+    img{max-width:100%;display:block}
+    a{color:inherit}
+    button,input,textarea{font:inherit}
+    a:focus-visible,button:focus-visible{outline:3px solid rgba(114,40,62,.35);outline-offset:3px;border-radius:10px}
+
+    .container{width:min(1180px,calc(100% - 40px));margin:0 auto}
+    .site-header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.82);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid rgba(28,27,31,.06)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:82px}
+    .brand{font-family:var(--serif);font-size:28px;line-height:1;letter-spacing:-.03em;text-decoration:none}
+    .nav-links{display:flex;align-items:center;gap:36px}
+    .nav-links a{font-size:16px;text-decoration:none;color:#3f3d45}
+    .nav-links a:hover{color:var(--burgundy)}
+
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:14px;border:1px solid transparent;text-decoration:none;font-weight:600;transition:transform .16s ease, background-color .16s ease, border-color .16s ease, color .16s ease, box-shadow .16s ease;min-height:56px}
+    .btn:hover{transform:translateY(-1px)}
+    .btn.primary{background:var(--burgundy);color:#fff;box-shadow:0 8px 24px rgba(114,40,62,.18)}
+    .btn.primary:hover{background:var(--burgundy-dark)}
+    .btn.secondary{background:#fff;border-color:#d9c2cb;color:var(--burgundy)}
+    .btn.secondary:hover{background:#faf6f8}
+    .btn.nav-cta{min-height:52px;padding:14px 24px;border-radius:12px}
+
+    .eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--burgundy)}
+    .section{padding:96px 0}
+    .section-header{max-width:760px;margin-bottom:32px}
+    .section-header.center{text-align:center;margin-left:auto;margin-right:auto}
+    h1,h2,h3{margin:0;color:var(--ink)}
+    h1{font-family:var(--serif);font-weight:600;font-size:clamp(3.2rem,6.2vw,5.85rem);line-height:.96;letter-spacing:-.055em}
+    h2{font-family:var(--serif);font-weight:600;font-size:clamp(2.4rem,4.1vw,4rem);line-height:1.02;letter-spacing:-.045em;margin-top:16px}
+    h3{font-family:var(--serif);font-weight:600;font-size:clamp(1.55rem,2vw,2rem);line-height:1.08;letter-spacing:-.035em}
+    p{margin:0 0 18px;color:var(--text)}
+    .lede{font-size:20px;line-height:1.55;color:#55525a}
+
+    .hero{padding:46px 0 72px}
+    .hero-shell{border-top:1px solid var(--line);padding-top:36px}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);align-items:center;gap:44px}
+    .hero-copy p{font-size:21px;line-height:1.55;color:#4f4c55;max-width:690px}
+    .hero-copy p strong{color:var(--ink)}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+    .hero-image{position:relative}
+    .hero-image img{width:100%;aspect-ratio:1.14/1;object-fit:cover;border-radius:26px;box-shadow:var(--shadow)}
+
+    .services-head{display:flex;justify-content:space-between;align-items:end;gap:24px;padding-top:8px;border-top:1px solid var(--line)}
+    .services-head .section-header{margin-bottom:18px}
+    .services-link{font-size:15px;color:var(--burgundy);text-decoration:none;font-weight:600;white-space:nowrap;padding-bottom:18px}
+    .services-link:hover{text-decoration:underline}
+    .card-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+    .card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px 28px 24px;display:flex;flex-direction:column;min-height:325px;box-shadow:0 2px 0 rgba(28,27,31,.02)}
+    .icon{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:#f4edef;color:var(--burgundy);font-size:24px;margin-bottom:20px}
+    .card p{color:#66636b;font-size:15px;line-height:1.65}
+    .card .summary{margin-bottom:16px}
+    .offer-list{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:14px}
+    .offer-list li{border-top:1px solid var(--line);padding-top:13px;line-height:1.35}
+    .offer-list strong{display:block;font-size:15px;font-weight:650;color:var(--ink)}
+    .offer-list small{display:block;color:#66636b;font-size:13px;line-height:1.5;margin-top:4px}
+    .price{display:inline-flex;font-size:14px;font-weight:750;color:var(--burgundy);background:#f5eaee;border-radius:8px;padding:5px 9px;margin-top:8px}
+    .card .closing{font-size:14px;line-height:1.5;color:#6b6369;margin-top:auto}
+    .card{min-height:0}
+
+    .arrow{margin-top:auto;color:var(--burgundy);font-size:28px;line-height:1;padding-top:10px}
+
+    .bio-wrap{display:grid;grid-template-columns:minmax(280px,380px) minmax(0,1fr);gap:48px;align-items:center}
+    .portrait-card{width:100%;max-width:360px;justify-self:center;background:var(--panel);border:1px solid var(--line);border-radius:28px;padding:16px;box-shadow:var(--shadow)}
+    .portrait-card img{width:100%;border-radius:20px;aspect-ratio:4/5;object-fit:cover}
+    .bio-copy .meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+    .chip{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;background:#f6f2f4;border:1px solid #eadbe1;color:#5d5460;font-size:14px}
+    .proof-box{margin-top:28px;background:var(--panel-2);border:1px solid var(--line);border-radius:22px;padding:24px 26px}
+    .proof-box p:last-child{margin-bottom:0}
+    .proof-link{color:var(--burgundy);text-decoration:none;font-weight:600}
+    .proof-link:hover{text-decoration:underline}
+
+    .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .step{padding:28px;background:var(--panel-2);border:1px solid var(--line);border-radius:22px}
+    .step-num{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#f1e8ec;color:var(--burgundy);font-weight:700;margin-bottom:18px}
+    .step p{font-size:15px;color:#696771;margin-bottom:0}
+
+    .contact{padding:96px 0 110px}
+    .contact-panel{background:linear-gradient(180deg,#fff,#fcfafb);border:1px solid var(--line);border-radius:32px;padding:52px 36px;text-align:center;box-shadow:var(--shadow)}
+    .contact-panel .lede{max-width:760px;margin:18px auto 0}
+    .contact-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:30px}
+    .fineprint{margin-top:16px;font-size:14px;color:#77727b}
+
+    .footer{border-top:1px solid var(--line);padding:28px 0 36px}
+    .footer-wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#6d6873;font-size:14px}
+    .footer a{text-decoration:none;color:var(--burgundy);font-weight:600}
+    .footer a:hover{text-decoration:underline}
+
+    @media (max-width:1080px){
+      .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .hero-grid,.bio-wrap{grid-template-columns:1fr}
+      .hero-image{order:0;max-width:620px;width:100%;margin-inline:auto}
+      .hero-copy p{max-width:none}
+    }
+    @media (max-width:760px){
+      .container{width:min(100% - 28px,1180px)}
+      .nav{min-height:72px}
+      .brand{font-size:23px}
+      .nav-links a:not(.btn){display:none}
+      .hero{padding:28px 0 64px}
+      .hero-shell{padding-top:26px}
+      .section{padding:74px 0}
+      .services-head{display:block}
+      .services-link{display:inline-block;padding-bottom:0;margin-top:10px}
+      .card-grid,.steps{grid-template-columns:1fr}
+      .contact{padding:74px 0 90px}
+      .contact-panel{padding:40px 22px;border-radius:24px}
+      .hero-actions .btn,.contact-actions .btn{width:100%}
+      .bio-wrap{gap:28px}
+      .portrait-card{max-width:270px}
+      .hero-image img{aspect-ratio:1.35/1}
+      .hero-grid{gap:28px}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*:before,*:after{transition:none !important;animation:none !important}
+    }
+
+    .nav-tools{display:flex;align-items:center;gap:16px;flex:none}
+    .lang-switch{display:flex;align-items:center;gap:2px}
+    .lang-option{display:grid;place-items:center;min-width:40px;min-height:44px;border:1px solid transparent;border-radius:10px;text-decoration:none}
+    .lang-option[aria-current="page"]{border-color:#dac3cc;background:#f7eff2}
+    .lang-option:hover{background:#f7eff2}
+    .lang-option svg{display:block;border-radius:2px;filter:drop-shadow(0 0 0.6px #827983)}
+    @media (max-width:920px){
+      .nav-links{gap:20px}
+      .nav-tools{gap:10px}
+    }
+    @media (max-width:760px){
+      .nav{gap:8px}
+      .nav-links .nav-cta{padding-inline:12px;font-size:14px;white-space:nowrap}
+      .nav-tools{gap:6px}
+    }
+    @media (max-width:390px){
+      .nav .brand{font-size:21px}
+      .nav-tools{gap:3px}
+      .lang-option{min-width:35px}
+      .nav-links .nav-cta{padding-inline:8px;font-size:13px;gap:4px}
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top">Claudio Laniado</a>
+      <div class="nav-tools">
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#services">Serviços</a>
+        <a href="#about">Sobre</a>
+        <a href="#contact">Contato</a>
+        <a class="btn primary nav-cta" href="#contact">Contato <span aria-hidden="true">↗</span></a>
+      </nav>
+      <nav class="lang-switch" aria-label="Idioma"><a class="lang-option" href="/?lang=en" hreflang="en" lang="en" aria-label="English (US)" title="English (US)"><svg aria-hidden="true" viewBox="0 0 26 13" width="20" height="14"><path fill="#fff" d="M0 0h26v13H0z"/><g fill="#b31942"><path d="M0 0h26v1H0z"/><path d="M0 2h26v1H0z"/><path d="M0 4h26v1H0z"/><path d="M0 6h26v1H0z"/><path d="M0 8h26v1H0z"/><path d="M0 10h26v1H0z"/><path d="M0 12h26v1H0z"/></g><path fill="#223964" d="M0 0h10v7H0z"/><g fill="#fff"><circle cx="1.1" cy="1" r=".31"/><circle cx="2.9" cy="1" r=".31"/><circle cx="4.7" cy="1" r=".31"/><circle cx="6.5" cy="1" r=".31"/><circle cx="8.3" cy="1" r=".31"/><circle cx="1.1" cy="2.3" r=".31"/><circle cx="2.9" cy="2.3" r=".31"/><circle cx="4.7" cy="2.3" r=".31"/><circle cx="6.5" cy="2.3" r=".31"/><circle cx="8.3" cy="2.3" r=".31"/><circle cx="1.1" cy="3.6" r=".31"/><circle cx="2.9" cy="3.6" r=".31"/><circle cx="4.7" cy="3.6" r=".31"/><circle cx="6.5" cy="3.6" r=".31"/><circle cx="8.3" cy="3.6" r=".31"/><circle cx="1.1" cy="4.9" r=".31"/><circle cx="2.9" cy="4.9" r=".31"/><circle cx="4.7" cy="4.9" r=".31"/><circle cx="6.5" cy="4.9" r=".31"/><circle cx="8.3" cy="4.9" r=".31"/><circle cx="1.1" cy="6.2" r=".31"/><circle cx="2.9" cy="6.2" r=".31"/><circle cx="4.7" cy="6.2" r=".31"/><circle cx="6.5" cy="6.2" r=".31"/><circle cx="8.3" cy="6.2" r=".31"/></g></svg></a><a class="lang-option" href="/pt-br/" hreflang="pt-BR" lang="pt-BR" aria-label="Português (Brasil)" title="Português (Brasil)" aria-current="page"><svg aria-hidden="true" viewBox="0 0 28 20" width="20" height="14"><path fill="#009739" d="M0 0h28v20H0z"/><path fill="#ffdf00" d="M14 2.9 25 10l-11 7.1L3 10z"/><circle cx="14" cy="10" r="4.2" fill="#002776"/><path fill="none" stroke="#fff" stroke-width="1" d="M10.2 8.4q4.5-.2 7.5 3.2"/><g fill="#fff"><circle cx="12.5" cy="11" r=".32"/><circle cx="14" cy="12.5" r=".32"/><circle cx="16.3" cy="11.9" r=".32"/><circle cx="15.6" cy="9" r=".25"/></g></svg></a></nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-shell">
+        <div class="hero-grid">
+          <div>
+            <div class="eyebrow">Ajuda prática para pequenas empresas</div>
+            <h1>Você toca o negócio.<br>Eu ajudo a fazê-lo funcionar melhor.</h1>
+            <div class="hero-copy" style="margin-top:26px;">
+              <p>Você não precisa virar especialista em inteligência artificial para aproveitar a tecnologia de hoje. Já dediquei centenas de horas a aplicar IA e outras ferramentas a problemas reais de empresas. Assim, você ganha tempo, trabalha com mais eficiência e pode se concentrar no que mais importa.</p>
+            </div>
+            <div class="hero-actions">
+              <a class="btn primary" href="#contact">Conte do que você precisa <span aria-hidden="true">→</span></a>
+              <a class="btn secondary" data-contact-purpose="ai_quick_win_review" href="mailto:claudio@claudiolaniado.com?subject=Avalia%C3%A7%C3%A3o%20gratuita%20de%20IA">Avaliação gratuita de IA</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <img src="/assets/hero-owner.jpg" alt="Dono de uma pequena empresa trabalhando no escritório.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="services-head">
+          <div class="section-header">
+            <div class="eyebrow">Serviços</div>
+            <h2>Apoio prático onde faz mais diferença para o seu negócio.</h2>
+          </div>
+          <a class="services-link" href="#contact">Conte como posso ajudar ↗</a>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <div class="icon" aria-hidden="true">⚙︎</div>
+            <h3>IA e automação</h3>
+            <p class="summary">Automatize o trabalho repetitivo.</p>
+            <ul class="offer-list">
+              <li><strong>Avaliação de oportunidades com IA</strong><span class="price">Grátis</span><small>Descubra uma maneira prática de economizar tempo com tecnologia.</small></li>
+              <li><strong>Acompanhamento de contatos de clientes</strong><small>Responda mais rápido a pedidos de orçamento e mensagens de clientes.</small></li>
+              <li><strong>Tarefas administrativas repetitivas</strong><small>Apoio com respostas a e-mails, organização de informações e rotinas administrativas.</small></li>
+            </ul>
+            <p class="closing">Tem outra tarefa que gostaria de automatizar? Me mostre.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">◻︎</div>
+            <h3>Marca, sites e presença digital</h3>
+            <p class="summary">Passe uma imagem profissional, seja lembrado e facilite o contato.</p>
+            <ul class="offer-list">
+              <li><strong>Site de uma página para sua empresa</strong><span class="price">A partir de US$ 99</span></li>
+              <li><strong>Nome, logotipo e guia de marca</strong><small>Crie uma identidade consistente para o seu negócio.</small></li>
+              <li><strong>Páginas de campanha e melhorias no site</strong><small>Divulgue uma oferta ou atualize o site que você já tem.</small></li>
+            </ul>
+            <p class="closing">Começando algo novo ou renovando sua imagem? Vamos conversar.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">◎</div>
+            <h3>Redes sociais e conteúdo</h3>
+            <p class="summary">Crie conteúdo que vale a pena publicar.</p>
+            <ul class="offer-list">
+              <li><strong>Carrossel para redes sociais</strong><span class="price">A partir de US$ 49</span></li>
+              <li><strong>Vídeo promocional curto / Reel / Short</strong><span class="price">A partir de US$ 49</span></li>
+              <li><strong>Conteúdo com o material que você já tem</strong><small>Transforme fotos, produtos, avaliações e ideias em boas publicações.</small></li>
+            </ul>
+            <p class="closing">Quer divulgar alguma coisa? Me conte.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">▥</div>
+            <h3>Clientes, vendas e organização do negócio</h3>
+            <p class="summary">Facilite a gestão no dia a dia.</p>
+            <ul class="offer-list">
+              <li><strong>Retome o contato com antigos clientes</strong><small>Volte a conversar com quem já comprou ou demonstrou interesse.</small></li>
+              <li><strong>Comunicação com clientes</strong><small>Acompanhamento de orçamentos, lembretes e pedidos de avaliação.</small></li>
+              <li><strong>Formulários, checklists e planilhas</strong><small>Organize os processos do dia a dia.</small></li>
+            </ul>
+            <p class="closing">Algo confuso, lento ou manual demais? Me mostre.</p>
+          </article>
+        </div>
+        <p style="margin-top:18px;font-size:14px;color:#77727b;">Só os serviços sinalizados acima têm preço inicial publicado. Para os demais, preparo um orçamento depois de entender sua necessidade. Confirmamos o escopo e o valor total antes de começar. Todos os preços são em dólares americanos.</p>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container bio-wrap">
+        <div class="portrait-card">
+          <img src="/assets/claudio-portrait.jpg" alt="Retrato de Claudio Laniado com suéter vinho e óculos pretos.">
+        </div>
+
+        <div class="bio-copy">
+          <div class="eyebrow">Quem está por trás do trabalho</div>
+          <h2>Sou o Claudio. Já estive do seu lado da mesa.</h2>
+          <p class="lede" style="font-size:19px;margin-top:18px;max-width:760px;">Há mais de 25 anos crio e administro empresas. Sei como é conciliar clientes, operação, marketing e aquela lista de coisas para resolver que nunca acaba.</p>
+          <p>Hoje, combino essa experiência com IA e ferramentas modernas para ajudar outros empreendedores a resolver problemas concretos, melhorar a operação e tirar projetos do papel.</p>
+          <div class="meta">
+            <span class="chip">Fundador do MemoireSnap</span>
+            <span class="chip">Las Vegas, Nevada</span>
+          </div>
+
+          <div class="proof-box">
+            <p><strong style="color:var(--ink);">Mão na massa, não só conselho.</strong></p>
+            <p>Criei e lancei o MemoireSnap, um produto que já está disponível no iPhone, no Android e na web. Uso desenvolvimento com apoio de IA e automação no dia a dia do produto e da empresa.</p>
+            <p>Também fui reconhecido entre os 10% de usuários de destaque do Replit Agent.</p>
+            <p><a class="proof-link" href="https://memoiresnap.com" target="_blank" rel="noopener noreferrer">Conheça o MemoireSnap ↗</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-header center">
+          <div class="eyebrow">Como funciona</div>
+          <h2>Simples, prático e sem enrolação.</h2>
+          <p class="lede">Você me conta o problema. Eu sugiro um próximo passo prático. Aí decidimos se vale a pena seguir.</p>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <div class="step-num">1</div>
+            <h3>Conte o que está acontecendo.</h3>
+            <p>Talvez você saiba exatamente do que precisa. Ou talvez só perceba que algo está confuso, lento ou desatualizado.</p>
+          </article>
+          <article class="step">
+            <div class="step-num">2</div>
+            <h3>Receba uma recomendação prática.</h3>
+            <p>Vou sugerir um caminho e explicar o que ele envolve: se dá para resolver rápido ou se faz sentido um projeto mais completo.</p>
+          </article>
+          <article class="step">
+            <div class="step-num">3</div>
+            <h3>Decida se quer seguir em frente.</h3>
+            <p>Sem pressão, sem tecnologia desnecessária e sem projeto grande, a menos que seu negócio realmente precise.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="eyebrow">Contato</div>
+          <h2>O que você gostaria de melhorar no seu negócio?</h2>
+          <p class="lede">Você não precisa entender de IA, automação ou sites. Basta me contar o que quer fazer, o que está tomando tempo demais ou o que poderia funcionar melhor.</p>
+          <div class="contact-actions">
+            <a class="btn primary" href="mailto:claudio@claudiolaniado.com?subject=Ajuda%20com%20meu%20neg%C3%B3cio&amp;body=Ol%C3%A1%2C%20Claudio%2C%0A%0AMeu%20neg%C3%B3cio%3A%0A%0ANo%20que%20preciso%20de%20ajuda%3A%0A%0A">Escreva para o Claudio <span aria-hidden="true">↗</span></a>
+            <a class="btn secondary" data-contact-purpose="ai_quick_win_review" href="mailto:claudio@claudiolaniado.com?subject=Avalia%C3%A7%C3%A3o%20gratuita%20de%20IA">Solicite a avaliação gratuita de IA</a>
+          </div>
+          <div class="fineprint">Por enquanto, é só mandar um e-mail. Sem cadastro, agendamento ou questionário longo.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-wrap">
+      <div>© <span id="year">2026</span> Claudio Laniado · Las Vegas e Henderson, Nevada</div>
+      <a href="mailto:claudio@claudiolaniado.com">claudio@claudiolaniado.com ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+
+    document.querySelectorAll('.lang-switch a').forEach(function (link) {
+      if (link.hasAttribute('aria-current')) {
+        link.addEventListener('click', function (event) {
+          if (!event.metaKey && !event.ctrlKey && !event.altKey && !event.shiftKey) event.preventDefault();
+        });
+        return;
+      }
+      var current = new URL(window.location.href);
+      var target = new URL(link.href);
+      current.searchParams.forEach(function (value, name) {
+        if (name !== 'lang') target.searchParams.append(name, value);
+      });
+      target.hash = current.hash;
+      link.href = target.href;
+      window.addEventListener('hashchange', function () {
+        target.hash = window.location.hash;
+        link.href = target.href;
+      });
+    });
+
+    // A click starts an email draft; it does not prove an inquiry was sent.
+    document.addEventListener('click', function(event) {
+      var link = event.target.closest('a[href]');
+      if (!link || typeof gtag !== 'function') return;
+      var href = link.getAttribute('href') || '';
+      var location = link.closest('footer') ? 'footer' :
+        link.closest('header') ? 'header' :
+        link.closest('#contact') ? 'contact_section' :
+        link.closest('.hero') ? 'hero' : 'content';
+      if (href.startsWith('mailto:claudio@claudiolaniado.com')) {
+        gtag('event', 'contact_click', {
+          contact_method: 'email',
+          contact_purpose: link.dataset.contactPurpose || 'general_inquiry',
+          contact_location: location
+        });
+      } else if (href === '#contact') {
+        gtag('event', 'contact_navigation_click', {
+          contact_location: location
+        });
+      }
+    });
+  </script>
+</body>
+</html>
