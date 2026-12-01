@@ -36,6 +36,8 @@
       }
     }());
   </script>
+  <link rel="stylesheet" href="/assets/contact.css">
+  <script src="/assets/contact.js" defer></script>
   <!-- Google Analytics 4: ClaudioLaniado.com (separate from MemoireSnap) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9795J0YWYH"></script>
   <script>
@@ -146,7 +148,7 @@
     .contact-panel{background:linear-gradient(180deg,#fff,#fcfafb);border:1px solid var(--line);border-radius:32px;padding:52px 36px;text-align:center;box-shadow:var(--shadow)}
     .contact-panel .lede{max-width:760px;margin:18px auto 0}
     .contact-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:30px}
-    .fineprint{margin-top:16px;font-size:14px;color:#77727b}
+    #ai-review{scroll-margin-top:100px}
 
     .footer{border-top:1px solid var(--line);padding:28px 0 36px}
     .footer-wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#6d6873;font-size:14px}
@@ -234,7 +236,7 @@
             </div>
             <div class="hero-actions">
               <a class="btn primary" href="#contact">Conte do que você precisa <span aria-hidden="true">→</span></a>
-              <a class="btn secondary" data-contact-purpose="ai_quick_win_review" href="mailto:claudio@claudiolaniado.com?subject=Avalia%C3%A7%C3%A3o%20gratuita%20de%20IA">Avaliação gratuita de IA</a>
+              <a class="btn secondary" data-inquiry="ai" href="#ai-review">Avaliação gratuita de IA</a>
             </div>
           </div>
           <div class="hero-image">
@@ -363,11 +365,33 @@
           <div class="eyebrow">Contato</div>
           <h2>O que você gostaria de melhorar no seu negócio?</h2>
           <p class="lede">Você não precisa entender de IA, automação ou sites. Basta me contar o que quer fazer, o que está tomando tempo demais ou o que poderia funcionar melhor.</p>
-          <div class="contact-actions">
-            <a class="btn primary" href="mailto:claudio@claudiolaniado.com?subject=Ajuda%20com%20meu%20neg%C3%B3cio&amp;body=Ol%C3%A1%2C%20Claudio%2C%0A%0AMeu%20neg%C3%B3cio%3A%0A%0ANo%20que%20preciso%20de%20ajuda%3A%0A%0A">Escreva para o Claudio <span aria-hidden="true">↗</span></a>
-            <a class="btn secondary" data-contact-purpose="ai_quick_win_review" href="mailto:claudio@claudiolaniado.com?subject=Avalia%C3%A7%C3%A3o%20gratuita%20de%20IA">Solicite a avaliação gratuita de IA</a>
+          <form class="inquiry-form" id="ai-review" action="https://formsubmit.co/2911889988557f13cb140cd887ef4e1f" method="post" aria-describedby="inquiry-privacy">
+            <input type="hidden" name="_next" value="https://claudiolaniado.com/pt-br/obrigado/">
+            <input type="hidden" name="_url" value="https://claudiolaniado.com/pt-br/">
+            <input type="hidden" name="_subject" value="Mensagem do site | Claudio Laniado">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="language" value="pt-BR">
+            <input class="inquiry-pot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="inquiry-grid">
+              <label>Nome<input type="text" name="name" autocomplete="name" maxlength="120" required></label>
+              <label>E-mail<input type="email" name="email" autocomplete="email" maxlength="254" required></label>
+            </div>
+            <label>Como posso ajudar?
+              <select id="inquiry-type" name="topic">
+                <option value="general_inquiry">Mensagem geral</option>
+                <option value="ai_quick_win_review">Avaliação gratuita de IA</option>
+              </select>
+            </label>
+            <label>Sua mensagem<textarea name="message" maxlength="3000" required></textarea></label>
+            <p class="privacy" id="inquiry-privacy">Vou usar seus dados apenas para responder. O formulário é entregue pelo <a href="https://formsubmit.co/privacy.pdf" target="_blank" rel="noopener noreferrer">FormSubmit</a>. Não inclua informações confidenciais.</p>
+            <button type="submit" class="btn primary">Enviar mensagem <span aria-hidden="true">→</span></button>
+          </form>
+          <div class="contact-email">
+            <span>Prefere escrever pelo Gmail ou Outlook?</span>
+            <strong id="contact-email-address">claudio@claudiolaniado.com</strong>
+            <button class="copy-email" type="button" hidden data-success="Endereço copiado." data-fallback="Copie o endereço destacado.">Copiar e-mail</button>
           </div>
-          <div class="fineprint">Por enquanto, é só mandar um e-mail. Sem cadastro, agendamento ou questionário longo.</div>
+          <div role="status" id="copy-status"></div>
         </div>
       </div>
     </section>
@@ -376,7 +400,7 @@
   <footer class="footer">
     <div class="container footer-wrap">
       <div>© <span id="year">2026</span> Claudio Laniado · Las Vegas e Henderson, Nevada</div>
-      <a href="mailto:claudio@claudiolaniado.com">claudio@claudiolaniado.com ↗</a>
+      <a href="#contact">Contato ↗</a>
     </div>
   </footer>
 
@@ -404,7 +428,7 @@
       });
     });
 
-    // A click starts an email draft; it does not prove an inquiry was sent.
+    // Navigation intent only. Never send contact form contents to analytics.
     document.addEventListener('click', function(event) {
       var link = event.target.closest('a[href]');
       if (!link || typeof gtag !== 'function') return;
@@ -413,15 +437,10 @@
         link.closest('header') ? 'header' :
         link.closest('#contact') ? 'contact_section' :
         link.closest('.hero') ? 'hero' : 'content';
-      if (href.startsWith('mailto:claudio@claudiolaniado.com')) {
-        gtag('event', 'contact_click', {
-          contact_method: 'email',
-          contact_purpose: link.dataset.contactPurpose || 'general_inquiry',
-          contact_location: location
-        });
-      } else if (href === '#contact') {
+      if (href === '#contact' || href === '#ai-review') {
         gtag('event', 'contact_navigation_click', {
-          contact_location: location
+          contact_location: location,
+          contact_purpose: href === '#ai-review' ? 'ai_quick_win_review' : 'general_inquiry'
         });
       }
     });
