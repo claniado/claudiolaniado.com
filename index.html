@@ -206,6 +206,26 @@
       .lang-option{min-width:35px}
       .nav-links .nav-cta{padding-inline:8px;font-size:13px;gap:4px}
     }
+    .nav-links a.linkedin-profile{display:inline-grid;place-items:center;width:44px;height:44px;margin-inline:-8px;border-radius:8px;color:#0a66c2;flex:none}
+    .linkedin-profile svg{display:block;width:22px;height:22px}
+    .nav-links a.linkedin-profile:hover{background:#edf4fb}
+    #published-articles{padding-top:0}
+    .writing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:0}
+    .writing-card{display:flex;flex-direction:column;gap:12px;height:100%;padding:24px;background:var(--white);border:1px solid var(--line);border-radius:20px}
+    .writing-card time,.writing-language{font-size:14px;color:#66636b}
+    .writing-card h3{font-size:20px;line-height:1.35;margin:0}
+    .writing-card a{align-self:flex-start;color:var(--burgundy);font-weight:700;margin-top:auto;text-underline-offset:3px}
+    .writing-card a:focus-visible,.linkedin-profile:focus-visible{outline:2px solid var(--burgundy);outline-offset:3px}
+    @media(max-width:760px){
+      .nav-links a.linkedin-profile{margin-inline:0}
+      .nav-links{gap:5px}
+      .writing-grid{grid-template-columns:1fr;gap:12px}
+      .writing-card{padding:20px}
+    }
+    @media(max-width:400px){
+      .nav{flex-wrap:wrap;min-height:auto;padding-block:8px}
+      .nav-tools{margin-inline-start:auto}
+    }
   </style>
 </head>
 <body>
@@ -214,6 +234,7 @@
       <a class="brand" href="#top">Claudio Laniado</a>
       <div class="nav-tools">
       <nav class="nav-links" aria-label="Main navigation">
+        <a class="linkedin-profile" href="https://www.linkedin.com/in/claniado" target="_blank" rel="noopener noreferrer" aria-label="Claudio Laniado on LinkedIn (opens in a new tab)"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect width="24" height="24" rx="4" fill="currentColor"/><path fill="#fff" d="M6 9h3v10H6zm1.5-4a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zM11 9h3v1.3c.6-.9 1.5-1.5 2.8-1.5 2.4 0 3.2 1.5 3.2 4V19h-3v-5.5c0-1.3-.3-2-1.4-2-1 0-1.6.8-1.6 2V19h-3z"/></svg></a>
         <a href="#services">Services</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
@@ -356,6 +377,37 @@
             <p>No pressure. No unnecessary technology. No big project unless that’s genuinely what your business needs.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="published-articles" aria-labelledby="published-articles-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="published-articles-title">Published Articles</h2>
+        </div>
+        <ul class="writing-grid">
+          <li>
+            <article class="writing-card">
+              <time datetime="2026-12-02">Dec. 2, 2026</time>
+              <h3 lang="en">Every Business Has One Bottleneck. AI Can Loosen It.</h3>
+              <a href="https://www.linkedin.com/pulse/every-business-has-one-bottleneck-ai-can-loosen-claudio-laniado-3bjqc" target="_blank" rel="noopener noreferrer" aria-label="Read on LinkedIn (opens in a new tab): Every Business Has One Bottleneck. AI Can Loosen It.">Read on LinkedIn <span aria-hidden="true">↗</span></a>
+            </article>
+          </li>
+          <li>
+            <article class="writing-card">
+              <time datetime="2026-11-15">Nov. 15, 2026</time>
+              <h3 lang="en">Stop Chasing the Next AI Tool. Get Really Good at One.</h3>
+              <a href="https://www.linkedin.com/pulse/stop-chasing-next-ai-tool-get-really-good-one-claudio-laniado-foxjc" target="_blank" rel="noopener noreferrer" aria-label="Read on LinkedIn (opens in a new tab): Stop Chasing the Next AI Tool. Get Really Good at One.">Read on LinkedIn <span aria-hidden="true">↗</span></a>
+            </article>
+          </li>
+          <li>
+            <article class="writing-card">
+              <time datetime="2026-11-11">Nov. 11, 2026</time>
+              <h3 lang="en">Lessons I Learned After Developing and Launching a Whole Product as a Solo Entrepreneur</h3>
+              <a href="https://www.linkedin.com/pulse/lessons-i-learned-after-developing-launching-whole-product-laniado-djtpc" target="_blank" rel="noopener noreferrer" aria-label="Read on LinkedIn (opens in a new tab): Lessons I Learned After Developing and Launching a Whole Product as a Solo Entrepreneur">Read on LinkedIn <span aria-hidden="true">↗</span></a>
+            </article>
+          </li>
+        </ul>
       </div>
     </section>
 
